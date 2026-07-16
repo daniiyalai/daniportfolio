@@ -1,0 +1,10 @@
+{
+  "name": "d-cosmetics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "D. Cosmetics — brand website by Danyal",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}
